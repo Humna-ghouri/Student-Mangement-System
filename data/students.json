@@ -1,0 +1,18 @@
+[
+    {
+        "student_id": "momnazakir9",
+        "name": "Momna",
+        "age": 18,
+        "grade": "A",
+        "email": "momnazakir9@gmail.com",
+        "performance": "Excellent"
+    },
+    {
+        "student_id": "ayrakhan",
+        "name": "Ayra",
+        "age": 18,
+        "grade": "A",
+        "email": "ayra87@gmail.com",
+        "performance": "Excellent"
+    }
+]
